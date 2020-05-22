@@ -1,19 +1,20 @@
 In the end I want to have the possibility to define boards in a plain-text file. For this a format needs to be defined, and the current available boards (and scenarios).
 
 Current thought is something like (for the vault board):
-+ + +-+ +-+ + +-+ +-+ + +
- R b b Y b b Y b b b y b 
-+ + + + + + + + + + + + +
- t D D Y b|p Y b b b y b
-+ + + + + + + + + + + + +
-|v b b h b b P b h b y b| (how far I got)
-+ + + + + + + + + + + + +
-+ + + + + + + + + + + + +
-+ + + + + + + + + + + + +
-+ + + + + + + + + + + + +
-+ + + + + + + + + + + + +
-+ + + + + + + + + + + + +
-
+```
+ + + +-+ +-+ + +-+ +-+ + +
+  R b b Y b b Y b b b y b 
+ + + + + + + + + + + + + +
+  t D D Y b|p Y b b b y b
+ + + + + + + + + + + + + +
+ |v b b h b b P b h b y b| (how far I got)
+ + + + + + + + + + + + + +
+ + + + + + + + + + + + + +
+ + + + + + + + + + + + + +
+ + + + + + + + + + + + + +
+ + + + + + + + + + + + + +
+ + + + + + + + + + + + + +
+```
 
 
 #### Especially the codes for the conveyor belts are up for discussion.
@@ -38,7 +39,7 @@ Legend:
 * D: Dual-speed conveyor belt exiting right
 * |: Vertical wall
 * -: Horizontal wall
-* >: Vertical wall + lasermount pointing right
+* \>: Vertical wall + lasermount pointing right
 * <: Vertical wall + lasermount pointing left
 * ^: Horizontal wall + lasermount pointing up
 * _: Horizontal wall + lasermount pointing down
