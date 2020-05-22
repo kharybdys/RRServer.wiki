@@ -45,3 +45,5 @@ Legend:
 * _: Horizontal wall + lasermount pointing down
 
 Problems: Cannot handle pushers with more than one wall to choose from
+
+You can contribute by writing boards and scenarios in this format, or by helping me figure out the best way to define the format.
