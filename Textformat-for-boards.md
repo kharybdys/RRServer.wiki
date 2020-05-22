@@ -1,6 +1,6 @@
 In the end I want to have the possibility to define boards in a plain-text file. For this a format needs to be defined, and the current available boards (and scenarios).
 
-Current thought is something like (for the vault board):
+Current thought is something like (eg. for the vault board):
 ```
  + + +-+ +-+ + +-+ +-+ + +
   R b b Y b b Y b b b y b 
