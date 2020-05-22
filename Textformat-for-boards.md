@@ -15,10 +15,10 @@ Current thought is something like (for the vault board):
  + + + + + + + + + + + + +
  + + + + + + + + + + + + +
 ```
-
+Flags: 1,1;2,2;3,3
 
 #### Especially the codes for the conveyor belts are up for discussion.
-
+Coordinates 1,1 is the top-left corner.
 Legend:
 * b: basic element
 * h: hole
@@ -44,6 +44,11 @@ Legend:
 * ^: Horizontal wall + lasermount pointing up
 * _: Horizontal wall + lasermount pointing down
 
-Problems: Cannot handle pushers with more than one wall to choose from
+Problems: 
+* Cannot handle pushers with two walls in a corner to choose from
+* Cannot handle multiple lasers
+
+Advantages:
+* Staying visually close to the real boards.
 
 You can contribute by writing boards and scenarios in this format, or by helping me figure out the best way to define the format.
