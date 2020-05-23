@@ -91,5 +91,61 @@ Or is the version without + more easy to parse visually?
   b v b b b b y b b b b R 
       ^   -     -   -     
 ```
+Version where basic elements are spaces. I think this one is too difficult to create without mistakes:
+```
+      -   -     -   -     
+  R     Y     Y       y   
+                          
+  t D D Y  |p Y       y   
+                          
+ |v     h     P   h   y  |
+            - -           
+  d v                 y   
+          -     -         
+ >  v    |       |       <
+                          
+    v  |    O O    |p     
+                          
+    v p|    O O    |P d d 
+                          
+ >  v    |       |    y  <
+      -   -     -         
+  c t                 y   
+            - -           
+ |      h     p   h   y  |
+                          
+  d v         d d d d y   
+                          
+    v         y         R 
+      ^   -     -   -     
+```
+Basic elements are dots (actually the parser can be written to create a basic element out of everything it doesn't understand so it's up to the writer of the board):
+```
+      -   -     -   -     
+  R · · Y · · Y · · · y · 
+                          
+  t D D Y ·|p Y · · · y · 
+                          
+ |v · · h · · P · h · y ·|
+            - -           
+  d v · · · · · · · · y · 
+          -     -         
+ >· v · ·|· · · ·|· · · ·<
+                          
+  · v ·|· · O O · ·|p · · 
+                          
+  · v p|· · O O · ·|P d d 
+                          
+ >· v · ·|· · · ·|· · y ·<
+      -   -     -         
+  c t · · · · · · · · y · 
+            - -           
+ |· · · h · · p · h · y ·|
+                          
+  d v · · · · d d d d y · 
+                          
+  · v · · · · y · · · · R 
+      ^   -     -   -     
+```
 
 You can contribute by writing boards and scenarios in this format, or by helping me figure out the best way to define the format.
