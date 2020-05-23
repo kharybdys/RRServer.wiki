@@ -7,7 +7,7 @@ Current thought is something like (eg. for the vault board):
  + + + + + + + + + + + + +
   t D D Y b|p Y b b b y b
  + + + + + + + + + + + + +
- |v b b h b b P b h b y b| (how far I got)
+ |v b b h b b P b h b y b|
  + + + + + +-+-+ + + + + +
   d v b b b b b b b b y b
  + + + + +-+ + +-+ + + + +
