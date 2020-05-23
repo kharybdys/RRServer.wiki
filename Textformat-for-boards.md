@@ -8,17 +8,29 @@ Current thought is something like (eg. for the vault board):
   t D D Y b|p Y b b b y b
  + + + + + + + + + + + + +
  |v b b h b b P b h b y b| (how far I got)
+ + + + + + +-+-+ + + + + +
+  d v b b b b b b b b y b
+ + + + + +-+ + +-+ + + + +
+ >b v b b|b b b b|b b b b<
  + + + + + + + + + + + + +
+  b v b|b b O O b b|p b b
  + + + + + + + + + + + + +
+  b v p|b b O O b b|P d d
  + + + + + + + + + + + + +
+ >b v b b|b b b b|b b y b<
+ + + +-+ +-+ + +-+ + + + +
+  c t b b b b b b b b y b
+ + + + + + +-+-+ + + + + +
+ |b b b h b b p b h b y b|
  + + + + + + + + + + + + +
+  d v b b b b d d d d y b 
  + + + + + + + + + + + + +
- + + + + + + + + + + + + +
+  b v b b b b y b b b b R 
+ + + +^+ +-+ + +-+ +-+ + +
 ```
-Flags: 1,1;2,2;3,3
+Flags will be listed separately as a list of coordinates, with 1,1 always being the top-left corner.
 
 #### Especially the codes for the conveyor belts are up for discussion.
-Coordinates 1,1 is the top-left corner.
 Legend:
 * b: basic element
 * h: hole
