@@ -5,21 +5,21 @@ Current thought is something like (eg. for the vault board):
  + + +-+ +-+ + +-+ +-+ + +
   R b b Y b b Y b b b y b 
  + + + + + + + + + + + + +
-  t D D Y b|p Y b b b y b
+  t D D Y b|p Y b b b y b 
  + + + + + + + + + + + + +
  |v b b h b b P b h b y b|
  + + + + + +-+-+ + + + + +
-  d v b b b b b b b b y b
+  d v b b b b b b b b y b 
  + + + + +-+ + +-+ + + + +
  >b v b b|b b b b|b b b b<
  + + + + + + + + + + + + +
-  b v b|b b O O b b|p b b
+  b v b|b b O O b b|p b b 
  + + + + + + + + + + + + +
-  b v p|b b O O b b|P d d
+  b v p|b b O O b b|P d d 
  + + + + + + + + + + + + +
  >b v b b|b b b b|b b y b<
  + + +-+ +-+ + +-+ + + + +
-  c t b b b b b b b b y b
+  c t b b b b b b b b y b 
  + + + + + +-+-+ + + + + +
  |b b b h b b p b h b y b|
  + + + + + + + + + + + + +
@@ -62,5 +62,34 @@ Problems:
 
 Advantages:
 * Staying visually close to the real boards.
+
+Or is the version without + more easy to parse visually?
+```
+      -   -     -   -     
+  R b b Y b b Y b b b y b 
+                          
+  t D D Y b|p Y b b b y b 
+                          
+ |v b b h b b P b h b y b|
+            - -           
+  d v b b b b b b b b y b 
+          -     -         
+ >b v b b|b b b b|b b b b<
+                          
+  b v b|b b O O b b|p b b 
+                          
+  b v p|b b O O b b|P d d 
+                          
+ >b v b b|b b b b|b b y b<
+      -   -     -         
+  c t b b b b b b b b y b 
+            - -           
+ |b b b h b b p b h b y b|
+                          
+  d v b b b b d d d d y b 
+                          
+  b v b b b b y b b b b R 
+      ^   -     -   -     
+```
 
 You can contribute by writing boards and scenarios in this format, or by helping me figure out the best way to define the format.
